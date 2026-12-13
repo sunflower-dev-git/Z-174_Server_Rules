@@ -12,17 +12,17 @@ En Version
 - The transfer of cities according to the new rating is carried out peacefully, without creeps and attacks from the occupying alliance.
 - The distribution of cities at levels 5–6 is carried out only after a discussion among the TOP‑5 alliances. In case of a disputed situation, the president has the final say.
 - The distribution of cities at levels 1–4 is based on an assessment of the server’s alliances’ effectiveness:
-    -   Participation in inter‑server events.
-    -   The number of players near the capital border during Expedition Madness.
-    -   Activity in resolving server issues, including in the TOP‑20 chat.
-    -   Alliance position in the ranking.
+    -   Participation in inter‑server events.  
+    -   The number of players near the capital border during Expedition Madness.  
+    -   Activity in resolving server issues, including in the TOP‑20 chat.  
+    -   Alliance position in the ranking.  
     -   Compliance with server rules: the fewer violations, the higher the rating. 
 - The president retains the decisive right to resolve conflict situations.
 The president (or their authorized representative) is required to participate in the preparation and coordination of BEs.
 To notify all players about important server events in a timely manner.
 The President is obliged to respect the rights of all server players in matters of the allocation of ministers, and not to give preference to a particular alliance.
- 
-2. PROHIBITION OF ATTACKS AND PERMITTED TARGETS
+
+🛡 2. PROHIBITION OF ATTACKS AND PERMITTED TARGETS
 - Attacks on any alliances are prohibited.
 - On the entire server, including the gray zone, it is allowed to attack only players without an alliance, regardless of the nickname.
 - All other players are protected by the rules. There are no exceptions, including for the sake of pharma and murder.
@@ -57,26 +57,26 @@ Compliance with the rules is mandatory for all alliances and server players.
 
 ----------
 
-⚖️ SELF‑DETERMINATION IS PROHIBITED!
-🚫 1. PROHIBITION OF SELF‑INITIATED ATTACKS
+⚖️ SELF‑DETERMINATION IS PROHIBITED!  
+🚫 1. PROHIBITION OF SELF‑INITIATED ATTACKS  
 It is strictly forbidden to attack the bases of players from other alliances without prior coordination.
-Even a single strike is prohibited until:
-🔹 The R4/R5 of your alliance contacts the leadership of the other alliance.
-🔹 Permission to attack is obtained.
-🔹 The leadership of another alliance will not warn or prepare its members.
-🔹 Your R4/R5 will not give you permission.
-⚠️ An uncoordinated attack may provoke a war between entire alliances!
-📸 2. WHAT TO DO IF YOU ARE ROBBED?
-If a player from our server robs your special operation, truck, or train:
-1️⃣ Take a screenshot of the violation.
-2️⃣ Pass it on to the R4/R5 of your alliance.
-3️⃣ Wait for the decision and instructions from the officers.
-✅ You don’t need to do anything else on your own!
-Do not attack the offender or try to punish them on your own. Resolving such situations is the responsibility of the alliance leadership.
-⚠️ 3. RESPONSIBILITY
-Even if another player violated the server rules first, this DOES NOT give you the right to violate them in response.
-If the punishment for robbing a special vehicle or truck exceeds the permissible limit (in particular, resetting the offender without R4/R5 approval), the one who exceeded the punishment will be reset themselves.
-❗ VENGEANCE IS PROHIBITED!
+Even a single strike is prohibited until:  
+🔹 The R4/R5 of your alliance contacts the leadership of the other alliance.  
+🔹 Permission to attack is obtained.  
+🔹 The leadership of another alliance will not warn or prepare its members.  
+🔹 Your R4/R5 will not give you permission.  
+⚠️ An uncoordinated attack may provoke a war between entire alliances!  
+📸 2. WHAT TO DO IF YOU ARE ROBBED?  
+If a player from our server robs your special operation, truck, or train:  
+1️⃣ Take a screenshot of the violation.  
+2️⃣ Pass it on to the R4/R5 of your alliance.  
+3️⃣ Wait for the decision and instructions from the officers.  
+✅ You don’t need to do anything else on your own!  
+Do not attack the offender or try to punish them on your own. Resolving such situations is the responsibility of the alliance leadership.  
+⚠️ 3. RESPONSIBILITY  
+Even if another player violated the server rules first, this DOES NOT give you the right to violate them in response.  
+If the punishment for robbing a special vehicle or truck exceeds the permissible limit (in particular, resetting the offender without R4/R5 approval), the one who exceeded the punishment will be reset themselves.  
+❗ VENGEANCE IS PROHIBITED!  
 A personal conflict between two players should not become the cause of war between entire alliances.
 
 ---------------
@@ -92,16 +92,16 @@ RU Version
 - Передача городов согласно новому рейтингу осуществляется мирным путём, без крепов и атак со стороны занимающего альянса.
 - Распределение городов 5-6 уровней проводится только после обсуждения вопроса альянсами ТОП-5. В случае спорной ситуации решающее слово остается за президентом.  
 - Распределение городов 1-4 уровней производится на основании оценки эффективности альянсов сервера:
-    -    Участие в межсерверных ивентах.
-    -    Количество игроков у границы столицы во время Безумия Экспедиции.
-    -    Активность в решении проблем сервера, в том числе в чате ТОП-20.
-    -    Позиция альянса в рейтинге.
+    -    Участие в межсерверных ивентах.  
+    -    Количество игроков у границы столицы во время Безумия Экспедиции.  
+    -    Активность в решении проблем сервера, в том числе в чате ТОП-20.  
+    -    Позиция альянса в рейтинге.  
     -    Соблюдение правил сервера: чем меньше нарушений, тем выше рейтинг. 
 - За президентом остается решающее право в решение конфликтных ситуаций.
 Президент (либо его доверенное лицо) обязан участвовать в подготовке и координации БЭ.
 Своевременно оповещать всех игроков о важных моментах сервера.
 Президент обязан соблюдать права всех игроков сервера в вопросах распределения министров, и не отдавать предпочтение определенному альянсу.
- 
+
 🛡 2. ЗАПРЕТ НА АТАКИ И РАЗРЕШЁННЫЕ ЦЕЛИ
 - Атаки на любые альянсы запрещены.
 - На всём сервере, включая серую зону, разрешено атаковать только игроков без альянса, независимо от ника.
@@ -138,24 +138,24 @@ RU Version
 
 ----------
 
-⚖️ САМОСУД ЗАПРЕЩЁН!
-🚫 1. ЗАПРЕТ НА САМОВОЛЬНЫЕ НАПАДЕНИЯ
+⚖️ САМОСУД ЗАПРЕЩЁН!  
+🚫 1. ЗАПРЕТ НА САМОВОЛЬНЫЕ НАПАДЕНИЯ  
 Категорически запрещено нападать на базы игроков других альянсов без предварительного согласования.
-Даже один удар запрещён, пока:
-🔹 R4/R5 вашего альянса не свяжутся с руководством другого альянса.
-🔹 Не будет получено разрешение на нападение.
-🔹 Руководство другого альянса не предупредит и не подготовит своих участников.
-🔹 Ваши R4/R5 не дадут вам разрешение.
-⚠️ Несогласованное нападение может спровоцировать войну между целыми альянсами!
-📸 2. ЧТО ДЕЛАТЬ, ЕСЛИ ВАС ОГРАБИЛИ?
-Если игрок нашего сервера ограбил вашу спецоперацию, грузовик или поезд:
-1️⃣ Сделайте скриншот нарушения.
-2️⃣ Передайте его R4/R5 своего альянса.
-3️⃣ Дождитесь решения и указаний офицеров.
-✅ Больше ничего самостоятельно делать не нужно!
-Не нападайте на нарушителя и не пытайтесь самостоятельно его наказать. Урегулирование таких ситуаций — задача руководства альянсов.
-⚠️ 3. ОТВЕТСТВЕННОСТЬ
-Даже если другой игрок первым нарушил правила сервера, это НЕ даёт вам права нарушать их в ответ.
-Если наказание за грабёж спецухи или фуры превышает допустимое (в частности, обнуление виновника без согласования R4/R5), тот, кто превысил наказание, сам будет обнулён.
-❗ САМОСУД ЗАПРЕЩЁН!
+Даже один удар запрещён, пока:  
+🔹 R4/R5 вашего альянса не свяжутся с руководством другого альянса.  
+🔹 Не будет получено разрешение на нападение.  
+🔹 Руководство другого альянса не предупредит и не подготовит своих участников.  
+🔹 Ваши R4/R5 не дадут вам разрешение.  
+⚠️ Несогласованное нападение может спровоцировать войну между целыми альянсами!  
+📸 2. ЧТО ДЕЛАТЬ, ЕСЛИ ВАС ОГРАБИЛИ?  
+Если игрок нашего сервера ограбил вашу спецоперацию, грузовик или поезд:  
+1️⃣ Сделайте скриншот нарушения.  
+2️⃣ Передайте его R4/R5 своего альянса.  
+3️⃣ Дождитесь решения и указаний офицеров.  
+✅ Больше ничего самостоятельно делать не нужно!  
+Не нападайте на нарушителя и не пытайтесь самостоятельно его наказать. Урегулирование таких ситуаций — задача руководства альянсов.  
+⚠️ 3. ОТВЕТСТВЕННОСТЬ  
+Даже если другой игрок первым нарушил правила сервера, это НЕ даёт вам права нарушать их в ответ.  
+Если наказание за грабёж спецухи или фуры превышает допустимое (в частности, обнуление виновника без согласования R4/R5), тот, кто превысил наказание, сам будет обнулён.  
+❗ САМОСУД ЗАПРЕЩЁН!  
 Личный конфликт двух игроков не должен становиться причиной войны между целыми альянсами.
