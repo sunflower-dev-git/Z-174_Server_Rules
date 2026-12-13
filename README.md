@@ -12,8 +12,8 @@ En Version
 - The transfer of cities according to the new rating is carried out peacefully, without creeps and attacks from the occupying alliance.
 - The distribution of cities at levels 5–6 is carried out only after a discussion among the TOP‑5 alliances. In case of a disputed situation, the president has the final say.
 - The distribution of cities at levels 1–4 is based on an assessment of the server’s alliances’ effectiveness:
-·       Participation in inter‑server events. 
-·       The number of players near the capital border during Expedition Madness. 
+    -   Participation in inter‑server events.
+    -   The number of players near the capital border during Expedition Madness. 
 ·       Activity in resolving server issues, including in the TOP‑20 chat. 
 ·       Alliance position in the ranking. 
 ·       Compliance with server rules: the fewer violations, the higher the rating. 
