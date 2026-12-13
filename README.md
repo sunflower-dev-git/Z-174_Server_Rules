@@ -17,7 +17,7 @@ En Version
     -   Activity in resolving server issues, including in the TOP‑20 chat.
     -   Alliance position in the ranking.
     -   Compliance with server rules: the fewer violations, the higher the rating. 
-- The president retains the decisive right to resolve conflict situations.
+The president retains the decisive right to resolve conflict situations.
 The president (or their authorized representative) is required to participate in the preparation and coordination of BEs.
 To notify all players about important server events in a timely manner.
 The President is obliged to respect the rights of all server players in matters of the allocation of ministers, and not to give preference to a particular alliance.
