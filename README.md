@@ -13,10 +13,10 @@ En Version
 - The distribution of cities at levels 5–6 is carried out only after a discussion among the TOP‑5 alliances. In case of a disputed situation, the president has the final say.
 - The distribution of cities at levels 1–4 is based on an assessment of the server’s alliances’ effectiveness:
     -   Participation in inter‑server events.
-    -   The number of players near the capital border during Expedition Madness. 
-·       Activity in resolving server issues, including in the TOP‑20 chat. 
-·       Alliance position in the ranking. 
-·       Compliance with server rules: the fewer violations, the higher the rating. 
+    -   The number of players near the capital border during Expedition Madness.
+    -   Activity in resolving server issues, including in the TOP‑20 chat.
+    -   Alliance position in the ranking.
+    -   Compliance with server rules: the fewer violations, the higher the rating. 
 The president retains the decisive right to resolve conflict situations.
 The president (or their authorized representative) is required to participate in the preparation and coordination of BEs.
 To notify all players about important server events in a timely manner.
@@ -92,11 +92,11 @@ RU Version
 - Передача городов согласно новому рейтингу осуществляется мирным путём, без крепов и атак со стороны занимающего альянса.
 - Распределение городов 5-6 уровней проводится только после обсуждения вопроса альянсами ТОП-5. В случае спорной ситуации решающее слово остается за президентом.  
 - Распределение городов 1-4 уровней производится на основании оценки эффективности альянсов сервера:
-·       Участие в межсерверных ивентах. 
-·       Количество игроков у границы столицы во время Безумия Экспедиции. 
-·       Активность в решении проблем сервера, в том числе в чате ТОП-20. 
-·       Позиция альянса в рейтинге. 
-·       Соблюдение правил сервера: чем меньше нарушений, тем выше рейтинг. 
+    -    Участие в межсерверных ивентах.
+    -    Количество игроков у границы столицы во время Безумия Экспедиции.
+    -    Активность в решении проблем сервера, в том числе в чате ТОП-20.
+    -    Позиция альянса в рейтинге.
+    -    Соблюдение правил сервера: чем меньше нарушений, тем выше рейтинг. 
 За президентом остается решающее право в решение конфликтных ситуаций.
 Президент (либо его доверенное лицо) обязан участвовать в подготовке и координации БЭ.
 Своевременно оповещать всех игроков о важных моментах сервера.
